@@ -133,7 +133,11 @@ export function MarketingHeader({ tone = 'auto' }: Props) {
             type="button"
             className={cn(
               'inline-flex h-10 w-10 items-center justify-center rounded-lg lg:hidden',
-              light ? 'text-charcoal' : 'text-ivory',
+              menuOpen
+                ? 'text-ivory outline-ivory transition-colors hover:bg-ivory/15 active:bg-ivory/25'
+                : light
+                  ? 'text-charcoal'
+                  : 'text-ivory',
             )}
             aria-expanded={menuOpen}
             aria-controls={menuId}
@@ -195,7 +199,7 @@ export function MarketingHeader({ tone = 'auto' }: Props) {
                 asChild
                 variant="inverse"
                 size="lg"
-                className="focus-visible:ring-ivory focus-visible:ring-offset-evergreen-deep"
+                className="border-ivory/70 bg-ivory/12 text-ivory hover:border-ivory hover:bg-ivory/22 active:bg-ivory/30 aria-disabled:pointer-events-none aria-disabled:opacity-50 focus-visible:ring-ivory focus-visible:ring-offset-evergreen-deep"
               >
                 <a href={LOGIN_URL} onClick={() => setMenuOpen(false)}>
                   Log in
@@ -205,7 +209,7 @@ export function MarketingHeader({ tone = 'auto' }: Props) {
                 asChild
                 variant="accent"
                 size="lg"
-                className="focus-visible:ring-offset-evergreen-deep"
+                className="active:bg-[#b68629] aria-disabled:pointer-events-none aria-disabled:opacity-50 focus-visible:ring-offset-evergreen-deep"
               >
                 <a href={SIGNUP_URL} onClick={() => setMenuOpen(false)}>
                   Start Free Trial
