@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 
 import { MarketingFooter } from '@/components/marketing/MarketingFooter'
 import { MarketingHeader } from '@/components/marketing/MarketingHeader'
+import { VendorReadinessHeroVideo } from '@/components/marketing/VendorReadinessHeroVideo'
 import { Button } from '@/components/ui/button'
 import {
   CONTACT_PATH,
@@ -107,32 +108,41 @@ export default function VendorReadinessPage() {
             aria-hidden="true"
           />
           <div className="relative mx-auto w-full max-w-[1280px] px-5 pt-[108px] pb-14 sm:px-8 sm:pt-[116px] sm:pb-16">
-            <p className="hero-rise font-display text-[0.72rem] font-semibold tracking-[0.2em] text-evergreen/80 uppercase sm:text-xs">
-              Docket Tree
-            </p>
-            <h1
-              id="vendor-readiness-heading"
-              className="hero-rise delay-1 mt-3 max-w-3xl font-display text-[2.15rem] leading-[1.08] font-semibold tracking-tight text-balance text-charcoal sm:text-5xl"
-            >
-              Vendor readiness for property operations
-            </h1>
-            <p className="hero-rise delay-2 mt-5 max-w-2xl text-base leading-relaxed text-slate sm:text-lg">
-              Docket Tree is software that helps property operations teams manage
-              vendor readiness — documents, requests, reviews, and expirations —
-              in one connected workspace. Status is customer-defined readiness,
-              not a legal or coverage determination.
-            </p>
-            <div className="hero-rise delay-3 mt-8 flex flex-wrap items-center gap-3">
-              <Button asChild size="lg" variant="accent">
-                <a href={SIGNUP_URL}>Start Free Trial</a>
-              </Button>
-              <Button asChild size="lg" variant="secondary">
-                <a href={CONTACT_PATH}>Contact</a>
-              </Button>
+            <div className="grid w-full grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.28fr)] lg:gap-10 xl:gap-12">
+              <div className="min-w-0">
+                <p className="hero-rise font-display text-[0.72rem] font-semibold tracking-[0.2em] text-evergreen/80 uppercase sm:text-xs">
+                  Docket Tree
+                </p>
+                <h1
+                  id="vendor-readiness-heading"
+                  className="hero-rise delay-1 mt-3 max-w-xl font-display text-[2.15rem] leading-[1.08] font-semibold tracking-tight text-balance text-charcoal sm:text-5xl lg:text-[2.65rem] xl:text-5xl"
+                >
+                  Vendor readiness for property operations
+                </h1>
+                <p className="hero-rise delay-2 mt-5 max-w-xl text-base leading-relaxed text-slate sm:text-lg">
+                  Docket Tree is software that helps property operations teams
+                  manage vendor readiness — documents, requests, reviews, and
+                  expirations — in one connected workspace. Status is
+                  customer-defined readiness, not a legal or coverage
+                  determination.
+                </p>
+                <div className="hero-rise delay-3 mt-8 flex flex-wrap items-center gap-3">
+                  <Button asChild size="lg" variant="accent">
+                    <a href={SIGNUP_URL}>Start Free Trial</a>
+                  </Button>
+                  <Button asChild size="lg" variant="secondary">
+                    <a href={CONTACT_PATH}>Contact</a>
+                  </Button>
+                </div>
+                <p className="hero-rise delay-4 mt-3 text-sm text-slate/90">
+                  30-day free trial · Questions about a walkthrough? Use Contact.
+                </p>
+              </div>
+
+              <div className="hero-rise delay-2 min-w-0 w-full justify-self-stretch">
+                <VendorReadinessHeroVideo className="w-full" />
+              </div>
             </div>
-            <p className="hero-rise delay-4 mt-3 text-sm text-slate/90">
-              30-day free trial · Questions about a walkthrough? Use Contact.
-            </p>
           </div>
         </section>
 
