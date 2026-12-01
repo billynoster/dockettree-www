@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { Inter, Manrope } from 'next/font/google'
 
+import { JsonLd } from '@/components/marketing/JsonLd'
+import { SITE_DESCRIPTION, SITE_URL } from '@/lib/site'
+
 import './globals.css'
 
 const manrope = Manrope({
@@ -16,10 +19,9 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://dockettree.com'),
+  metadataBase: new URL(SITE_URL),
   title: 'Docket Tree | Vendor Readiness Software for Property Operations',
-  description:
-    'Docket Tree helps property operations teams manage vendor readiness, documents, requests, reviews, and expirations in one connected workspace.',
+  description: SITE_DESCRIPTION,
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
     title: 'Docket Tree | Vendor readiness, in one place.',
     description:
       'Track documents, expirations, and next steps across every property. Everything connected. Nothing lost.',
-    url: 'https://dockettree.com',
+    url: SITE_URL,
     siteName: 'Docket Tree',
     images: [
       {
@@ -51,7 +53,7 @@ export const metadata: Metadata = {
     images: ['/share/og-default.png'],
   },
   alternates: {
-    canonical: 'https://dockettree.com',
+    canonical: SITE_URL,
   },
 }
 
@@ -66,6 +68,7 @@ export default function RootLayout({
       className={`${manrope.variable} ${inter.variable} h-full overflow-x-clip antialiased`}
     >
       <body className="min-h-full overflow-x-clip bg-ivory font-sans text-charcoal">
+        <JsonLd />
         {children}
       </body>
     </html>
