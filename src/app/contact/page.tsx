@@ -3,13 +3,14 @@ import type { Metadata } from 'next'
 import { ContactForm } from '@/components/marketing/ContactForm'
 import { MarketingFooter } from '@/components/marketing/MarketingFooter'
 import { MarketingHeader } from '@/components/marketing/MarketingHeader'
+import { SITE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
   title: 'Contact | Docket Tree',
   description:
     'Get in touch with Docket Tree about vendor readiness, demos, or enterprise plans for property operations.',
   alternates: {
-    canonical: 'https://dockettree.com/contact',
+    canonical: `${SITE_URL}/contact`,
   },
 }
 

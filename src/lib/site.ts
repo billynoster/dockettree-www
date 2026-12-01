@@ -1,3 +1,12 @@
+/** Canonical marketing origin (apex). Prefer over www. */
+export const SITE_URL = 'https://dockettree.com'
+export const SITE_NAME = 'Docket Tree'
+/** Matches root metadata — keep in sync; do not invent claims. */
+export const SITE_DESCRIPTION =
+  'Docket Tree helps property operations teams manage vendor readiness, documents, requests, reviews, and expirations in one connected workspace.'
+/** Public marketing paths included in sitemap (static export). */
+export const MARKETING_PATHS = ['/', '/contact'] as const
+
 /** Marketing site → app routes (do not invent destinations). */
 export const APP_URL = 'https://app.dockettree.com'
 export const SIGNUP_URL = `${APP_URL}/signup`
