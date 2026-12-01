@@ -3,6 +3,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
 
 import { fadeUp } from '@/lib/motion'
+import { VENDOR_READINESS_PATH } from '@/lib/site'
 
 const STATUSES = [
   { label: 'Ready', className: 'status-chip-ready' },
@@ -37,6 +38,14 @@ export function ReadinessSection() {
           <p className="mt-3 text-base leading-relaxed text-slate sm:text-lg">
             Docket Tree helps teams understand operational readiness without
             reducing every vendor to a simple compliant or non-compliant label.
+          </p>
+          <p className="mt-5 text-sm sm:text-base">
+            <a
+              href={VENDOR_READINESS_PATH}
+              className="font-semibold text-evergreen underline-offset-2 hover:underline"
+            >
+              What vendor readiness means for property ops
+            </a>
           </p>
         </motion.div>
 
