@@ -5,7 +5,7 @@ export const SITE_NAME = 'Docket Tree'
 export const SITE_DESCRIPTION =
   'Docket Tree helps property operations teams manage vendor readiness, documents, requests, reviews, and expirations in one connected workspace.'
 /** Public marketing paths included in sitemap (static export). */
-export const MARKETING_PATHS = ['/', '/contact'] as const
+export const MARKETING_PATHS = ['/', '/contact', '/vendor-readiness'] as const
 
 /** Marketing site → app routes (do not invent destinations). */
 export const APP_URL = 'https://app.dockettree.com'
@@ -22,6 +22,8 @@ export const X_URL = 'https://x.com/dockettree'
 export const CONTACT_PATH = '/contact'
 /** Pricing “Contact Sales” → same form (no personal mailto in the bundle). */
 export const CONTACT_SALES_URL = CONTACT_PATH
+/** Cornerstone explainer — linked from home + footer (not primary header nav). */
+export const VENDOR_READINESS_PATH = '/vendor-readiness'
 
 /** In-page anchors use `/#…` so they resolve from `/contact` and other routes. */
 export const NAV_ANCHORS = [

@@ -5,6 +5,7 @@ import {
   CONTACT_PATH,
   LOGIN_URL,
   NAV_ANCHORS,
+  VENDOR_READINESS_PATH,
   X_URL,
 } from '@/lib/site'
 
@@ -46,6 +47,11 @@ export function MarketingFooter() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a className="hover:text-evergreen" href={VENDOR_READINESS_PATH}>
+                  Vendor readiness
+                </a>
+              </li>
             </ul>
           </div>
 
